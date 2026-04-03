@@ -1,5 +1,3 @@
-
-📁 FICHIER 1 : src/App.js
 import React, { useState, useEffect } from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route, Link, useParams, useNavigate } from "react-router-dom";
@@ -1652,7 +1650,6 @@ function App() {
 }
 
 export default App;
-📁 FICHIER 2 : src/App.css
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap');
 
 ::-webkit-scrollbar { width: 8px; height: 8px; }
@@ -1746,7 +1743,6 @@ body {
   * { @apply border-border; }
   body { @apply bg-background text-foreground; }
 }
-📁 FICHIER 4 : netlify.toml (à la racine du projet frontend)
 [build]
   publish = "build"
   command = "npm run build"
@@ -1755,19 +1751,4 @@ body {
   from = "/*"
   to = "/index.html"
   status = 200
-📁 FICHIER 5 : public/_redirects
 /*    /index.html   200
-C'est tout ! Ces 5 fichiers contiennent l'intégralité du code. Le site est 100% statique et prêt pour Netlify.
-Apr 3 at 11:22 AM
-
-Rollback
-
-Agent is waiting...
-
-
-
-Save
-
-Fork
-
-Ultra# Retraite
